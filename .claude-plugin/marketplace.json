@@ -1,0 +1,15 @@
+{
+  "name": "nova-plugins",
+  "description": "Мои плагины для дизайна в Figma",
+  "owner": {
+    "name": "nowiszn"
+  },
+  "plugins": [
+    {
+      "name": "nova",
+      "source": "./plugins/nova",
+      "description": "Дизайн-система UniStudi: правила, компоненты, иконки, токены, мобильная версия 390/320",
+      "version": "1.1.2"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "nova",
+  "description": "Дизайн-система UniStudi: правила сборки макетов в Figma (десктоп и мобильная версия 390/320), каталог компонентов, иконки, токены",
+  "version": "1.1.2",
+  "author": {
+    "name": "nowiszn"
+  },
+  "keywords": [
+    "figma",
+    "design-system",
+    "mobile"
+  ]
+}
